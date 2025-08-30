@@ -182,8 +182,13 @@ public class MainActivity extends AppCompatActivity {
 
     private void LoadUserInfor() {
         user = ObjectSharedPreferences.getSavedObjectFromPreference(MainActivity.this, "User", "MODE_PRIVATE", User.class);
-        tvHiName.setText("Hi "+ user.getUser_Name());
-        Glide.with(getApplicationContext()).load(user.getAvatar()).into(ivAvatar);
+        if (user != null) {
+            tvHiName.setText("Hi " + user.getUser_Name());
+            Glide.with(getApplicationContext()).load(user.getAvatar()).into(ivAvatar);
+        } else {
+            tvHiName.setText("Hi Guest");
+            ivAvatar.setImageResource(R.drawable.icon_app); // Ảnh mặc định nếu chưa có user
+        }
     }
 
     private void AnhXa() {

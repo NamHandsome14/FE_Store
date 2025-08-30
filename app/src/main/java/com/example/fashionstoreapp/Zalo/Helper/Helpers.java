@@ -10,6 +10,7 @@ import java.security.NoSuchAlgorithmException;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Objects;
+import androidx.annotation.NonNull;
 
 public class Helpers {
     private static int transIdDefault = 1;

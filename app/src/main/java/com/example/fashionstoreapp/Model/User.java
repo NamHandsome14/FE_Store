@@ -3,7 +3,9 @@ package com.example.fashionstoreapp.Model;
 import com.google.gson.annotations.Expose;
 import com.google.gson.annotations.SerializedName;
 
-import org.jetbrains.annotations.Contract;
+//import org.jetbrains.annotations.Contract;
+//import androidx.annotation.NonNull;
+//import androidx.annotation.Nullable;
 
 import java.io.Serializable;
 import java.util.List;
